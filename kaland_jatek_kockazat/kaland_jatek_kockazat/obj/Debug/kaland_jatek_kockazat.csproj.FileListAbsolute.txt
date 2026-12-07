@@ -1,0 +1,10 @@
+C:\Users\PestiLili\source\repos\kaland_jatek_kockazat\kaland_jatek_kockazat\bin\Debug\kaland_jatek_kockazat.exe.config
+C:\Users\PestiLili\source\repos\kaland_jatek_kockazat\kaland_jatek_kockazat\bin\Debug\kaland_jatek_kockazat.exe
+C:\Users\PestiLili\source\repos\kaland_jatek_kockazat\kaland_jatek_kockazat\bin\Debug\kaland_jatek_kockazat.pdb
+C:\Users\PestiLili\source\repos\kaland_jatek_kockazat\kaland_jatek_kockazat\obj\Debug\kaland_jatek_kockazat.csproj.AssemblyReference.cache
+C:\Users\PestiLili\source\repos\kaland_jatek_kockazat\kaland_jatek_kockazat\obj\Debug\kaland_jatek_kockazat.Form1.resources
+C:\Users\PestiLili\source\repos\kaland_jatek_kockazat\kaland_jatek_kockazat\obj\Debug\kaland_jatek_kockazat.Properties.Resources.resources
+C:\Users\PestiLili\source\repos\kaland_jatek_kockazat\kaland_jatek_kockazat\obj\Debug\kaland_jatek_kockazat.csproj.GenerateResource.cache
+C:\Users\PestiLili\source\repos\kaland_jatek_kockazat\kaland_jatek_kockazat\obj\Debug\kaland_jatek_kockazat.csproj.CoreCompileInputs.cache
+C:\Users\PestiLili\source\repos\kaland_jatek_kockazat\kaland_jatek_kockazat\obj\Debug\kaland_jatek_kockazat.exe
+C:\Users\PestiLili\source\repos\kaland_jatek_kockazat\kaland_jatek_kockazat\obj\Debug\kaland_jatek_kockazat.pdb
